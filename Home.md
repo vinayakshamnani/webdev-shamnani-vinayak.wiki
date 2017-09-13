@@ -1,0 +1,14 @@
+
+## About me
+
+My name is Vinayak Shamnani and I'm a **Graduate Student** at Northeastern University.
+
+### Past Experience
+I've worked as a Java (web) Developer at IBM, Philadelphia. My work focused on an MDM platform and delivering features and updates for our portal on a regular basis. 
+
+## About this repository
+This repository is intended for CS 5610 and Northeastern University. The class focuses on Web Development with an emphasis on Angular v4.
+
+## Useful Links
+
+Heroku app : https://webdev-shamnani-vinayak.herokuapp.com/
