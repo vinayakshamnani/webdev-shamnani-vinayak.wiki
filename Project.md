@@ -7,14 +7,14 @@ While we already have portals where users can view/comment on movies, songs, ima
 The portal will be a kind of a social network where users can browse movies, music and images from the web at the same site. We plan to utilize the Internet Movie Database (IMDb), Soundcloud and Flickr APIs for each category of media on our page. The users can either register or login to the portal using one of their existing social networks (Facebook, Twitter etc.)
 We also plan on integrating their existing flickr and soundcloud accounts, if they have one and wish to connect that with our portal. Finally, we attempt to populate the user’s page with media based on their browsing/comment history and critics’ comments.
 
-## Domain Objects
+### Domain Objects
 
 1.	Digital media (Image/Movie/Song)
 2.	Artist (Singer/Actors)
 3.	Genre
 4.	User-defined collection of media
 
-## Human Users
+### Human Users
 
 1.	Anonymous/Guest Users
 Browse through popular media on the website (General, not based on interests/profile)
@@ -34,7 +34,7 @@ Leave a critique on media/collection
 Monitor the website.
 Attend to user reports.
 
-## Relationships between human users
+### Relationships between human users
 
 1.	Guest user
 Can view public profiles of critics and registered users. 
@@ -47,7 +47,7 @@ Follow a critic/user
 Send message to user/critic
 Follow another critic
 
-## Relationships between human users and domain objects
+### Relationships between human users and domain objects
 
 1.	Guest User
 Browse/watch/listen to media
@@ -63,7 +63,7 @@ Report media
 Add a critique to media/collection
 Follow an artist
 
-## Relationships between domains
+### Relationships between domains
 
 1.	Media
 Can have multiple artists
